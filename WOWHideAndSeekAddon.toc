@@ -1,0 +1,9 @@
+## Interface: 120001
+## Version: 1.0.0
+## Title: Hide And Seek
+## Author: Trokolisz
+## Category-enUS: Miscellaneous
+## Notes: Runs hide-and-seek rounds with scanning, timers, and found tracking.
+## SavedVariables: HideAndSeekDB
+
+HideAndSeek.lua
