@@ -3,6 +3,7 @@
 A World of Warcraft addon for organizing and running custom Hide & Seek games with friends or guildmates.
 
 ## Features
+
 - Easy UI for scanning players, setting seeker, and running rounds
 - Automatic timer and phase management (hide/seek/finished)
 - Tracks found/unfound players and scores
@@ -13,6 +14,7 @@ A World of Warcraft addon for organizing and running custom Hide & Seek games wi
 - Solo testing loopback mode
 
 ## Usage
+
 1. **Install**: Place the addon folder in your `Interface/AddOns` directory.
 2. **Join the custom channel**: `/join hideandseek5676` (addon will auto-join, but you can chat here too)
 3. **Open the UI**: `/has` or `/hideandseek`
@@ -24,6 +26,7 @@ A World of Warcraft addon for organizing and running custom Hide & Seek games wi
 9. **Solo test**: `/has loopback` to simulate hider sync locally.
 
 ## Rules (default)
+
 - You have to hide in the designated area.
 - You cannot hide in a spot that can't be reached without leaving the designated area.
 - You cannot hide in a spot where you need to fly, use a mount, use an ability (or double jump).
@@ -34,13 +37,16 @@ A World of Warcraft addon for organizing and running custom Hide & Seek games wi
 - If you are found, you can't become a hiding spot for other players. If there is someone hiding in your hitbox, you have to move.
 
 ## Advanced
+
 - **Custom channel**: All sync is via `hideandseek5676` (addon auto-joins).
 - **No group required**: Anyone in the channel with the addon will sync.
 - **Loopback**: `/has loopback` for solo testing (organiser and hider in one client).
 
 ## Credits
-- Addon by [your name here]
-- UI and sync logic by GitHub Copilot
+
+- Addon by Trokolisz
+
+(This is a vibecoded slop, to fullfill a simple purpose)
 
 ---
 Enjoy your games! Suggestions and bug reports welcome.
